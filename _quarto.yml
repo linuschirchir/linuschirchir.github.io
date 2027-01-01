@@ -12,10 +12,9 @@ website:
   open-graph: true
   site-url: https://linuschirchir.com
   repo-url: https://github.com/linuschirchir/linuschirchir.github.io
-  repo-actions: [edit, issue]
   cookie-consent:
     type: express
-    prefs-text: "Change cookies 🍪"
+    prefs-text: "Change Cookies 🍪"
   # If you are forking our repo to develop content -- whether for Linus Chirchir 
   # or your own purposes -- please disable our Google Analytics tag during development.
   # If building your own site, replace our GA tag with your own GA tag before deployment.
@@ -33,6 +32,9 @@ website:
     - text: Home
       icon: house-fill
       href: index.qmd
+    - text: News
+      icon: newspaper
+      href: news.qmd  
     - text: Projects
       icon: clipboard-check-fill
       href: projects.qmd
@@ -47,10 +49,18 @@ website:
       aria-label: LinkedIn
       href: https://www.linkedin.com/in/LinusChirchir/
       target: _blank
+    - icon: mortarboard-fill
+      aria-label: Google Scholar
+      href: https://scholar.google.com/citations?user=0DCF9mwAAAAJ&hl=en
+      target: _blank
+    - icon: person-badge
+      aria-label: ORCID
+      href: https://orcid.org/0000-0003-2687-5967
+      target: _blank
     - icon: github
       aria-label: GitHub
       href: https://github.com/LinusChirchir
-      target: _blank
+      target: _blank      
     - icon: facebook
       aria-label: Facebook
       href: https://facebook.com/ChirchirLinus1
@@ -58,6 +68,10 @@ website:
     - icon: twitter-x
       aria-label: Twitter/X
       href: https://x.com/LinusChirchir
+      target: _blank
+    - icon: calendar-event
+      aria-label: Book a Session
+      href: https://tidycal.com/linuschirchir
       target: _blank
     - icon: envelope
       aria-label: Contact
@@ -68,22 +82,22 @@ website:
     left: >-
       Copyright &#169; {{< now year >}} Linus Chirchir
     right:
+      - text: "Book a Session"
+        href: https://tidycal.com/linuschirchir
+        target: _blank
       - text: "Accessibility"
         href: accessibility.qmd
         aria-label: Accessibility Commitment
       - text: "Code of Conduct"
         href: coc.qmd
         aria-label: Code of Conduct
-      - text: "Contact"
-        href: contact.qmd
-        aria-label: Contact
       - text: "Licence"
         href: licence.qmd
         aria-label: Licence Details
 format:
   html:
     grid: 
-      body-width: 2000px
+      body-width: 1500px
       sidebar-width: 200px
       margin-width: 200px
     theme:

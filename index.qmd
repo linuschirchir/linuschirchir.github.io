@@ -1,9 +1,9 @@
 ---
 title: "Linus Chirchir" 
 subtitle: |
-  <h5 style="text-align: center;">Data Analyst at Research Data Scotland</h5>
+  <h5 style="text-align: center;">Population & Health Data Science | Nursing & Midwifery Workforce | Data Stewardship</h5>
 image: images/profile.jpg
-image-alt: "Thats Me."
+image-alt: "Profile Image"
 about:
   id: hero-heading
   template: trestles
@@ -15,25 +15,20 @@ about:
       aria-label: LinkedIn
       href: https://www.linkedin.com/in/LinusChirchir/
       target: _blank
-    - icon: github
-      text: GitHub
-      aria-label: GitHub
-      href: https://github.com/LinusChirchir
+    - icon: mortarboard-fill
+      text: Google Scholar
+      aria-label: Google Scholar
+      href: https://scholar.google.com/citations?user=0DCF9mwAAAAJ&hl=en
       target: _blank
-    - icon: facebook
-      text: Facebook
-      aria-label: Facebook
-      href: https://facebook.com/ChirchirLinus1
+    - icon: person-badge
+      text: ORCID
+      aria-label: ORCID
+      href: https://orcid.org/0000-0003-2687-5967
       target: _blank
-    - icon: twitter-x
-      text: X
-      aria-label: Twitter/X
-      href: https://x.com/LinusChirchir
-      target: _blank
-    - icon: envelope
-      text: Contact
-      aria-label: Contact
-      href: mailto:linus@linuschirchir.com
+    - icon: calendar-event
+      text: Book a Session
+      aria-label: Book a Session
+      href: https://tidycal.com/linuschirchir
       target: _blank
 toc: false
 anchor-sections: false
@@ -42,11 +37,11 @@ execute:
 ---
 
 ::: {#hero-heading}
-I am a passionate Data Scientist with expertise in health information systems, healthcare research, and analytics. My work focuses on turning complex datasets into actionable insights that drive better healthcare outcomes and enhance operational efficiency. 🩺📈
+I am a Data Analyst at [Research Data Scotland (RDS)](https://www.researchdata.scot/about-rds/our-people/){target="_blank"} and a Doctoral Researcher at the [School of Health and Social Care, Edinburgh Napier University](https://www.napier.ac.uk/about-us/our-schools/the-school-of-health-and-social-care){target="_blank"}. My work and research bring together population and health data science, nursing and midwifery workforce research, and data stewardship.
 
-I am skilled in data cleaning, exploration, modelling, machine learning, and visualisation, along with comprehensive database management. My technical toolkit includes SQL, R, Git, GitHub, Tableau, Power BI, QGIS, SPSS and advanced Excel. 🛠️ Additionally, I specialise in R packages such as parallel, microbenchmark, shiny, data.table, tidyverse, caret, survival, forecast and dynamic report generation with Quarto.
+I am undertaking a [PhD in Health and Social Care](https://www.napier.ac.uk/research-and-innovation/doctoral-college/phd){target="_blank"}. My project, [Using Nationally Representative Data to Understand the Nursing and Midwifery Professions in the United Kingdom](https://www.findaphd.com/phds/project/using-nationally-representative-data-to-understand-the-nursing-and-midwifery-professions-in-the-united-kingdom-shsc0061/?p184975){target="_blank"}, uses linked administrative and population data to inform workforce planning and policy. Within this research, I have a particular interest in internationally trained professionals and their contribution to the UK health workforce. View my [Researcher Profile](https://napier-repository.worktribe.com/person/5283799/linus-chirchir){target="_blank"}.
 
-Proficient in both quantitative and qualitative analytics, I apply a wide range of statistical techniques including descriptive, predictive, and prescriptive methods, statistical analysis, forecasting, time series analysis, and hypothesis testing. 📊🔍
+At RDS, my work spans data preparation, metadata, synthetic data, reproducible analytical pipelines within Trusted Research Environments (TREs) and data stewardship. I help make complex administrative and health-related datasets easier to understand and use for research. Read more about my background in my [five-minute profile interview with RDS](https://www.researchdata.scot/news-and-insights/five-minute-profile-interview-with-linus-chirchir/){target="_blank"}.
 
-My mission is to harness the power of data science, artificial intelligence, and machine learning to improve healthcare quality and operational efficiency. I am passionate about using data to tell stories that inspire impactful change in the health sector. 💡📉
+I also lead [FRAME-DS: Framework for Recognising Applied Data Stewardship Within TRE Workforces - A Collaborative, Cross-Organisation Pilot](https://casdar.ac.uk/announcing-the-results-of-casdars-funding-call-round-1/){target="_blank"}, a project funded through [CaSDaR Network+](https://casdar.ac.uk/about/){target="_blank"} (Careers and Skills for Data-driven Research) to develop a framework and toolkit for recognising and supporting applied data stewardship within TRE workforces.
 :::

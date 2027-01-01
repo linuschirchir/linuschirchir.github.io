@@ -1,9 +1,6 @@
 ---
 pagetitle: "CV"
----
-
----
-execute: 
+execute:
   freeze: true
 anchor-sections: true
 ---
@@ -12,11 +9,55 @@ anchor-sections: true
 
 <!-- Centering the title -->
 
-<h1 style="text-align: center;">Curriculum Vitae</h1>
+<h1 style="text-align: center; margin-bottom: 0;">
+  Linus Chirchir
+</h1>
+
+<p style="text-align: center; line-height: 1.2; margin: 0.25rem 0 0.5rem 0;">
+  Data Analyst | Doctoral Researcher | Nursing, Population & Health Data Science<br>
+  Edinburgh, Scotland, United Kingdom
+</p>
+
+<div class="centered cv-links">
+
+  <i class="fas fa-id-badge"></i>
+  <a href="https://orcid.org/0000-0003-2687-5967" target="_blank">ORCID</a>
+
+  <span>|</span>
+
+  <i class="fas fa-graduation-cap"></i>
+  <a href="https://scholar.google.com/citations?user=0DCF9mwAAAAJ&hl=en" target="_blank">Google Scholar</a>
+
+  <span>|</span>
+
+  <i class="fas fa-book"></i>
+  <a href="https://www.scopus.com/authid/detail.uri?authorId=57217593474" target="_blank">Scopus</a>
+
+  <span>|</span>
+
+  <i class="fas fa-chart-line"></i>
+  <a href="https://www.webofscience.com/wos/author/record/AAP-3550-2020" target="_blank">Web of Science</a>
+
+</div>
+
+<div class="centered" style="margin-top:0.5rem; margin-bottom:1.5rem;">
+  <a href="files/CV_Linus_Chirchir.pdf"
+     class="btn btn-primary"
+     target="_blank"
+     download>
+    <i class="fas fa-download"></i> Download CV (PDF)
+  </a>
+</div>
 
 ## <i class="fas fa-user"></i> Personal Profile
 
-Data Scientist with experience in health information systems, research, and analytics. Specialised in cleaning, linking, and analysing large administrative datasets across health, education, and other public services within Trusted Research Environments such as the Scottish National Safe Haven. Skilled in developing reproducible analytical pipelines (RAP) in R and applying data science and machine learning to support evidence-based policy, improve outcomes, and drive operational efficiency.
+**Personal Profile**
+
+Data Analyst at Research Data Scotland and Doctoral Researcher at Edinburgh Napier University, specialising in administrative data for population and health research. My doctoral research uses linked data to understand the nursing and midwifery professions in the UK and inform workforce planning and policy. My experience spans Trusted Research Environments, synthetic data, metadata, reproducible analytical pipelines and data stewardship. I combine health data science and information systems expertise to support research that informs policy and delivers public benefit.
+
+## <i class="fas fa-search"></i> Research Interests
+
+Nursing and midwifery workforce research; population health and health inequalities; internationally trained health professionals; administrative data and record linkage; longitudinal data analysis; Trusted Research Environments; synthetic data; metadata and data stewardship; reproducible analytical methods; and machine learning for health research.
 
 ## <i class="fas fa-briefcase"></i> Work Experience
 
@@ -94,17 +135,17 @@ Data Scientist with experience in health information systems, research, and anal
 
 -  **Courses Taught:** Introduction to Computer Science, Introduction to Computers and Computing, Introduction to Internet and Web Design, Intermediate Hypertext Mark-up Language, Operating Systems, Data Communication and Computer Networks, Decision Support Systems and Expert Systems, Advanced Database Systems.
 
-## <i class="fas fa-cogs"></i> Skills
-
--  **Key Skills:** Proficient in data cleaning, exploration, modeling, machine learning, visualization, and database management.
-
--  **Technical Tools:** Skilled in R, SQL, Git (GitHub), Tableau, Power BI, QGIS, SPSS, and advanced Excel.
-
--  **Specialised Packages:** Expertise in parallel, microbenchmark, shiny, data.table, tidyverse, caret, survival,  forecast, and R Markdown
-
-- **Statistical Techniques:** Experienced in quantitative and qualitative analytics, including descriptive, predictive, and prescriptive methods, statistical analysis, forecasting, time series, and hypothesis testing.
-
 ## <i class="fas fa-graduation-cap"></i> Education
+
+::: {.d-inline-flex style="align-items:baseline"}
+::: p-2
+[![](images/enu_logo.png){width="80px" fig-alt="RDS Logo"}](https://www.napier.ac.uk/research-and-innovation/doctoral-college/phd)
+:::
+
+::: h3
+[Edinburgh Napier University](https://www.napier.ac.uk/research-and-innovation/doctoral-college/phd){target="_blank"}, Edinburgh, United Kingdom, Doctor of Philosophy in Health and Social Care, 10/2026 - 10/2029
+:::
+:::
 
 ::: {.d-inline-flex style="align-items:baseline"}
 ::: p-2
@@ -146,45 +187,108 @@ Data Scientist with experience in health information systems, research, and anal
 :::
 :::
 
-## <i class="fas fa-hands-helping"></i> Professional Service
+## <i class="fas fa-award"></i> Grant Funding
 
--   Peer Reviewer, [PLoS ONE](https://journals.plos.org/plosone/){target="_blank"}, [Journal of Medical Internet Research (JMIR)](https://www.jmir.org/){target="_blank"}, [JMIR Medical Informatics](https://medinform.jmir.org/){target="_blank"}, [JMIR Bioinformatics and Biotechnology](https://bioinform.jmir.org/){target="_blank"}, [JMIR Perioperative Medicine](https://periop.jmir.org/){target="_blank"}, and [JMIR Formative Research](https://formative.jmir.org/){target="_blank"} 03/2021 - Present
+**Principal Investigator – £64,508.43, March 2026**
+  
+Awarded funding for **FRAME-DS: Framework for Recognising Applied Data Stewardship Within TRE Workforces – A Collaborative, Cross-Organisation Pilot** through the UKRI-funded [Careers and Skills for Data-Driven Research (CaSDaR) Network+](https://casdar.ac.uk/announcing-the-results-of-casdars-funding-call-round-1/){target="_blank"} Research Technical Professional Call, part of Grant No. UKRI739.
+
+## <i class="fas fa-medal"></i> Honours and Recognition
+
+**UKRI-Endorsed Global Talent Recipient, May 2026**  
+
+Endorsed by [UK Research and Innovation (UKRI)](https://www.ukri.org/apply-for-funding/getting-a-global-talent-visa-to-do-research-in-the-uk/){target="_blank"} under the [Global Talent Endorsed Funder](https://www.gov.uk/global-talent-researcher-academic/uk-research-innovation-endorsement){target="_blank"} route in recognition of contributions to UKRI-funded research and innovation activities through [Administrative Data Research UK (ADR UK)](https://www.adruk.org/){target="_blank"} and [Research Data Scotland](https://www.researchdata.scot/work-and-impact/current-projects/adr-scotland-partnership/){target="_blank"}, supporting the secure and responsible use of administrative data for research and public benefit.
+
+## <i class="fas fa-cogs"></i> Technical Skills
+
+* **Programming and Statistical Analysis:** R, SQL, SPSS, and Advanced Excel.
+
+* **Statistical Methods:** Longitudinal and cohort analysis, demographic and population data analysis, regression modelling (linear, logistic, Poisson, negative binomial, Cox proportional hazards, and multilevel/mixed-effects models), epidemiological analysis, causal inference, record linkage, machine learning, spatial analysis, and hypothesis testing.
+
+* **Data Visualisation and GIS:** R, Tableau, Power BI, QGIS, and ArcGIS.
+
+* **Research Data Infrastructure:** Metadata standards, data governance, Trusted Research Environments (TREs), synthetic data generation, data quality assurance, administrative data research, and reproducible analytical pipelines (RAPs).
+
+* **Reproducible Research and Version Control:** Quarto, Git, and GitHub.
+
+## <i class="fas fa-hands-helping"></i> Peer Review, Mentorship and Research Engagement
+
+* **Member, [ESRC Peer Review College](https://www.ukri.org/wp-content/uploads/2025/11/ESRC-141125-PeerReviewCollegeMembersNovember2025.pdf){target="_blank"}** (10/2025 – Present)
+  Expert reviewer for grant applications in population methods, data science, and social statistics.
+
+* **Peer Reviewer** (03/2021 – Present)
+Reviewed 19 manuscripts across seven journals, including the [International Journal of Population Data Science](https://ijpds.org/peer-review){target="_blank"}, [Journal of Medical Internet Research (JMIR)](https://www.jmir.org/){target="_blank"}, [JMIR Medical Informatics](https://medinform.jmir.org/){target="_blank"}, [JMIR Bioinformatics and Biotechnology](https://bioinform.jmir.org/){target="_blank"}, [JMIR Perioperative Medicine](https://periop.jmir.org/){target="_blank"}, and [JMIR Formative Research](https://formative.jmir.org/){target="_blank"}, and [PLoS ONE](https://journals.plos.org/plosone/){target="_blank"}.
+
+* **[Certified Publons Academy Supervisor (Mentor)](https://www.webofscience.com/wos/author/record/AAP-3550-2020){target="_blank"}** (09/2020 – 04/2021)
+Mentored six trainees on the Publons Academy Practical Peer Review Training Course, providing structured feedback and final review assessments.
 
 ## <i class="fas fa-users"></i> Professional Affiliations
 
-::: {.d-inline-flex style="align-items:baseline"}
+::: {.d-flex style="align-items:baseline"}
 ::: p-2
-[![](images/rss_data_analyst.jpg){width="80px" fig-alt="RDS Logo"}](https://rss.org.uk/)
+[![](images/rda_logo.png){width="80px" fig-alt="RDA Logo"}](https://www.rd-alliance.org/)
 :::
 
-[Royal Statistical Society (RSS) Data Analyst Status](https://rss.org.uk/membership/professional-register/){target="_blank"}, 12/2024 - Present
+[Research Data Alliance](https://www.rd-alliance.org/members/linuschirchir/){target="_blank"}, Member, 01/2026 - Present
 :::
 
-::: {.d-inline-flex style="align-items:baseline"}
+::: {.d-flex style="align-items:baseline"}
 ::: p-2
-[![](images/rss_logo.svg){width="80px" fig-alt="RDS Logo"}](https://rss.org.uk/)
+[![](images/data_science_professional.jpg){width="80px" fig-alt="DSP Logo"}](https://rss.org.uk/)
 :::
 
-[Royal Statistical Society (RSS)](https://rss.org.uk/){target="_blank"}, Fellow of the Royal Statistical Society (FRSS), 08/2024 - Present
+[Royal Statistical Society Data Science Professional Status](https://rss.org.uk/membership/professional-development/data-science-professional/){target="_blank"}, 04/2026 - Present
 :::
 
-::: {.d-inline-flex style="align-items:baseline"}
+::: {.d-flex style="align-items:baseline"}
 ::: p-2
-[![](images/apha_logo.svg){width="80px" fig-alt="RDS Logo"}](https://www.aphanalysts.org/)
+[![](images/fedip_advanced_practitioner.PNG){width="80px" fig-alt="AdvFEDIP Logo"}](https://www.fedip.org/public-register)
+:::
+
+[The Federation for Informatics Professionals Advanced Practitioner FEDIP](https://www.credly.com/badges/77959f5a-a602-409d-aadb-1a4b47baafce){target="_blank"}, 12/2025 - Present
+:::
+
+::: {.d-flex style="align-items:baseline"}
+::: p-2
+[![](images/rss-grad_stat.jpg){width="80px" fig-alt="GradStat Logo"}](https://rss.org.uk/)
+:::
+
+[Royal Statistical Society Graduate Statistician Status](https://rss.org.uk/membership/professional-register/){target="_blank"}, 11/2025 - Present
+:::
+
+::: {.d-flex style="align-items:baseline"}
+::: p-2
+[![](images/rss_data_analyst.jpg){width="80px" fig-alt="Data Analyst Logo"}](https://rss.org.uk/)
+:::
+
+[Royal Statistical Society Data Analyst Status](https://rss.org.uk/membership/professional-register/){target="_blank"}, 12/2024 - 11/2025
+:::
+
+::: {.d-flex style="align-items:baseline"}
+::: p-2
+[![](images/rss_logo.PNG){width="80px" fig-alt="RSS Logo"}](https://rss.org.uk/)
+:::
+
+[Royal Statistical Society](https://rss.org.uk/){target="_blank"}, Member, 08/2024 - Present
+:::
+
+::: {.d-flex style="align-items:baseline"}
+::: p-2
+[![](images/apha_logo.PNG){width="80px" fig-alt="AphA Logo"}](https://www.aphanalysts.org/)
 :::
 
 [Association of Professional Healthcare Analysts (AphA)](https://www.aphanalysts.org/){target="_blank"}, Member, 02/2022 - Present
 :::
 
-## <i class="fas fa-certificate"></i> Certifications
+## <i class="fas fa-certificate"></i> Certifications and Training
+
+-   EPSRC and ESRC Peer Review Training, November 2025
+
+-   Office for National Statistics Safe Researcher Training, June 2025
 
 -   ISO/IEC 27001:2013 Information Security Management Systems Lead Audit Course, 25th - 30th October 2021
 
--   Certified Publons Academy Mentor, Starting April, 2021
-
 -   ISO 9001:2015 Quality Management Systems Internal Auditor Course, 8th - 11th December 2020
-
--   Certified Publons Academy Peer Reviewer, Starting September, 2020
 
 -   ISO/IEC 27001:2013 Information Security Management Systems Internal Auditor Course, 20th - 22nd June 2018
 
